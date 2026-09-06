@@ -1,9 +1,5 @@
 <div align="center">
 
-<img src="./identity-print.gif" width="780" alt="Animated fingerprint-style portrait of Sammarth Gupta"/>
-
-<br/>
-
 # `SAMMARTH GUPTA`
 
 ### `FULL-STACK ENGINEER` · `BACKEND ENGINEER` · `PRODUCT BUILDER`

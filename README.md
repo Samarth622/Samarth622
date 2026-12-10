@@ -14,10 +14,10 @@
 <a href="https://www.linkedin.com/in/samarthgupta622/">
 <img src="https://img.shields.io/badge/LINKEDIN-0B0D17?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
 </a>
-<a href="https://instagram.com/guptasamarth3471">
+<a href="https://instagram.com/guptasammarth3471">
 <img src="https://img.shields.io/badge/INSTAGRAM-0B0D17?style=for-the-badge&logo=instagram&logoColor=FF4FD8"/>
 </a>
-<a href="mailto:guptasamarth622@gmail.com">
+<a href="mailto:sammarth.gupta622@gmail.com">
 <img src="https://img.shields.io/badge/EMAIL-0B0D17?style=for-the-badge&logo=gmail&logoColor=7CFF6B"/>
 </a>
 

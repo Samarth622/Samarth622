@@ -1,355 +1,246 @@
 <div align="center">
-
-# `SAMMARTH GUPTA`
-
-### `FULL-STACK ENGINEER` · `BACKEND ENGINEER` · `PRODUCT BUILDER`
-
-<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&size=20&duration=2600&pause=700&color=00E5FF&center=true&vCenter=true&width=780&lines=Building+systems%2C+not+just+screens.;APIs+%7C+Microservices+%7C+Security+%7C+AI;Turning+ideas+into+real+products.;Always+building.+Always+learning.+Always+shipping." alt="Typing introduction"/>
-
-<br/>
-
-<a href="https://github.com/Samarth622">
-<img src="https://img.shields.io/badge/GITHUB-0B0D17?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
-<a href="https://www.linkedin.com/in/samarthgupta622/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B0D17?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
-</a>
-<a href="https://instagram.com/guptasammarth3471">
-<img src="https://img.shields.io/badge/INSTAGRAM-0B0D17?style=for-the-badge&logo=instagram&logoColor=FF4FD8"/>
-</a>
-<a href="mailto:sammarth.gupta622@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0D17?style=for-the-badge&logo=gmail&logoColor=7CFF6B"/>
-</a>
-
+  <img src="assets/banner.svg" alt="Samarth Gupta, Backend Engineer. Node.js, Java and Spring Boot. APIs, microservices and security." width="100%"/>
 </div>
 
----
+<p align="center">
+  <b>I build secure, scalable backends, and I learn by shipping real systems.</b>
+</p>
 
-<div align="center">
+<p align="center">
+  <a href="https://www.linkedin.com/in/samarthgupta622/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge"/></a>
+  <a href="mailto:guptasamarth622@gmail.com"><img alt="Email" src="https://img.shields.io/badge/Email-Say%20hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+  <img alt="Open to opportunities" src="https://img.shields.io/badge/Open%20to-Opportunities-00E5FF?style=for-the-badge&labelColor=0B0D17"/>
+</p>
 
-### `╭────────────────────────────────────────────────────────╮`
-### `│              DEVELOPER IDENTITY / ONLINE              │`
-### `╰────────────────────────────────────────────────────────╯`
+<p align="center">
+  <img src="assets/terminal.svg" alt="Terminal: samarth, backend engineer. 8 to 9 months professional, 3 plus years building projects. Now building northstar-banking-platform." width="760"/>
+</p>
 
-</div>
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-```text
-┌─────────────────────────────────────────────────────────────────────┐
-│  NAME        : SAMMARTH GUPTA                                      │
-│  ROLE        : FULL-STACK / BACKEND ENGINEER                       │
-│  EXPERIENCE  : 3+ YEARS                                            │
-│  FOCUS       : APIs • MICROSERVICES • SECURITY • PRODUCT SYSTEMS   │
-│  CURRENTLY   : AI FEATURES • JAVA • NODE.JS • SYSTEM DESIGN        │
-│  PHILOSOPHY  : BUILD → BREAK → UNDERSTAND → IMPROVE → SHIP        │
-└─────────────────────────────────────────────────────────────────────┘
-```
+## 👋 At a glance
 
-> **I like taking an idea from a rough thought to an actual system — designing the backend, building the product, solving the hard parts, and shipping something people can use.**
-
----
-
-# `01 / ENGINEERING.ARSENAL`
-
-<div align="center">
-
-### `LANGUAGES`
-
-<img src="https://skillicons.dev/icons?i=js,ts,java,cpp,python,go" />
-
-### `BACKEND & ARCHITECTURE`
-
-<img src="https://skillicons.dev/icons?i=nodejs,express,nestjs,spring" />
-
-`REST APIs` · `JWT` · `WebSockets` · `Microservices` · `Service Architecture`
-
-### `FRONTEND`
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,angular,redux,html,css,tailwind" />
-
-### `DATA / CLOUD / DEVOPS`
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,aws,docker,vercel" />
-
-### `TOOLS`
-
-<img src="https://skillicons.dev/icons?i=git,github,postman,vscode,figma,linux" />
-
-</div>
-
----
-
-# `02 / KEY.SYSTEMS`
-
-These are the systems I want you to notice first — not because they are the newest repositories, but because they show how I think about **architecture, security, AI and real products**.
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-## 🔐 `SECURECHAT`
-
-### End-to-End Encrypted Real-Time Chat
-
-A privacy-focused backend where the server relays encrypted payloads instead of reading message content.
-
-**Architecture**
-
-```text
-CLIENT
-  ↓
-AES-256-GCM
-  ↓
-RSA-WRAPPED KEY
-  ↓
-SOCKET.IO
-  ↓
-NODE / EXPRESS
-  ↓
-MONGODB
-```
-
-**Built with**
-
-`Node.js` `Express.js` `Socket.IO`  
-`MongoDB` `JWT` `AES-256-GCM` `RSA`
-
-**[VIEW REPOSITORY →](https://github.com/Samarth622/securechat-backend)**
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🏦 `BANKING CORE`
-
-### Microservices-Based Banking System
-
-A multi-service backend split around separate responsibilities instead of one giant application.
-
-**Architecture**
-
-```text
-             API GATEWAY
-                  │
-      ┌───────────┼───────────┐
-      ↓           ↓           ↓
-   ACCOUNT     PAYMENT    TRANSACTION
-      │           │           │
-      └──────┬────┴──────┬────┘
-             ↓           ↓
-      FRAUD DETECTION  NOTIFICATION
-```
-
-**Built with**
-
-`Java` `Spring Boot` `Docker`  
-`API Gateway` `Microservices`
-
-**[VIEW REPOSITORY →](https://github.com/Samarth622/Banking-Application)**
-
-</td>
-</tr>
-
-<tr>
-
-<td width="50%" valign="top">
-
-## 🤖 `RPF AI SYSTEM`
-
-### AI-Powered Procurement Platform
-
-A full-stack system for RFP generation, vendor management, proposal parsing and AI-assisted proposal comparison.
-
-**Flow**
-
-```text
-RFP
- ↓
-GEMINI AI
- ↓
-VENDORS
- ↓
-PROPOSALS
- ↓
-AI COMPARISON
- ↓
-DECISION
-```
-
-**Built with**
-
-`NestJS` `React` `TypeScript`  
-`MongoDB` `Gemini` `TailwindCSS`
-
-**[VIEW REPOSITORY →](https://github.com/Samarth622/RPF-AI-SYSTEM)**
-
-</td>
-
-<td width="50%" valign="top">
-
-## 🥗 `FOODLENS`
-
-### Food Intelligence Platform
-
-A product I built around barcode-based food lookup, nutrition analysis, personalization and consumption history.
-
-**Flow**
-
-```text
-BARCODE
-  ↓
-OPENFOODFACTS
-  ↓
-NORMALIZE
-  ↓
-NUTRITION ANALYSIS
-  ↓
-PERSONALIZED INSIGHT
-```
-
-**Built with**
-
-`React` `Node.js` `Express.js`  
-`MongoDB` `JWT` `REST APIs`
-
-**[BACKEND →](https://github.com/Samarth622/Foodlens-Backend)** · **[LIVE →](http://foodlens.in)**
-
-</td>
-
-</tr>
-</table>
-
----
-
-# `03 / OTHER BUILDS`
-
-| Project | What it explores |
+| | |
 |---|---|
-| 🎯 **Trello Clone Backend** | Boards, lists, cards, permissions, JWT auth & recommendation logic |
-| 🛒 **E-Commerce Systems** | Full-stack commerce, authentication, products, cart & orders |
-| 🧩 **NestJS Authentication** | Modular backend authentication patterns |
-| 💳 **Billing System** | React + Spring Boot full-stack architecture |
-| 🐞 **BugBuster Backend** | Backend/API engineering |
-| 🔗 **Webhook Server** | Event-driven backend communication |
-| 🎨 **JSON Visualizer** | Developer tooling & data visualization |
-| 💼 **LinkedIn Job Agent** | Automation and job discovery |
-| 🎥 **Video Subtitle Generator** | Media tooling & automation |
-| 🌐 **3D Web Experiences** | Three.js / GSAP / WebGL experiments |
+| 🎯 **Role** | Backend / Full-Stack Engineer |
+| 💼 **Professional experience** | ~8–9 months |
+| 🛠️ **Hands-on building** | 3+ years of personal and freelance projects |
+| 🧠 **Focus** | APIs · Microservices · Security · Product systems |
+| 🌱 **Now** | Northstar banking platform · Java · System design |
+| 🤝 **Open to** | Backend roles (Node.js / Java Spring Boot) · Freelance work · Open-source collaboration |
 
-**[EXPLORE ALL REPOSITORIES →](https://github.com/Samarth622?tab=repositories)**
+<!-- EDIT: change the "Open to" row (and the badge above) to match what you actually want. -->
 
----
+**What you'll find in my work**
 
-# `04 / ENGINEERING.SIGNAL`
+- 🔐 **Security by design**: encrypted messaging, JWT auth patterns, fraud-aware service design.
+- 🧱 **Clear service boundaries**: gateway, domain services and async notifications instead of one giant app.
+- 🚀 **Shipping**: founder of FoodLens, plus 4+ freelance projects delivered.
+- 🧩 **Strong fundamentals**: 1000+ coding problems solved.
 
-<div align="center">
+**How I work**
 
-<img src="https://github-readme-stats.vercel.app/api?username=Samarth622&show_icons=true&hide_border=true&bg_color=0B0D17&title_color=FFFFFF&text_color=9FEFFF&icon_color=7CFF6B&ring_color=FF4FD8" height="170"/>
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Samarth622&hide_border=true&background=0B0D17&ring=FF4FD8&fire=7CFF6B&currStreakLabel=9FEFFF&sideLabels=FFFFFF&dates=8EA0B8" height="170"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Samarth622&layout=compact&hide_border=true&bg_color=0B0D17&title_color=FFFFFF&text_color=9FEFFF" height="150"/>
-
-</div>
-
----
-
-# `05 / ACHIEVEMENTS.UNLOCKED`
-
-```text
-╭──────────────────────────────────────────────────────────────╮
-│  🥇  1st Rank — Intercollege Coding Hackathon               │
-│  🚀  Founder — FoodLens                                      │
-│  🧩  1000+ Coding Problems Solved                           │
-│  💼  4+ Freelance Projects                                  │
-│  ⭐  5-Star Client Feedback                                 │
-│  🧱  Microservices + Scalable Backend Systems               │
-╰──────────────────────────────────────────────────────────────╯
+```mermaid
+flowchart LR
+    A["Build"] --> B["Break"] --> C["Understand"] --> D["Improve"] --> E["Ship"]
+    E -.-> A
 ```
 
----
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-# `06 / CURRENT.MISSION`
+## 🛠️ Tech stack
 
-```text
-SYSTEM STATUS : ████████████████████████  ONLINE
+| | |
+|---|---|
+| **Languages** | ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white) ![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white) |
+| **Backend** | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white) ![REST](https://img.shields.io/badge/REST%20APIs-0B0D17?style=flat-square) ![Microservices](https://img.shields.io/badge/Microservices-0B0D17?style=flat-square) |
+| **Frontend** | ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white) ![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) ![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white) |
+| **Databases** | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white) ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black) |
+| **Cloud & DevOps** | ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![Terraform](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white) ![Ansible](https://img.shields.io/badge/Ansible-EE0000?style=flat-square&logo=ansible&logoColor=white) ![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white) ![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white) |
+| **Tools** | ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white) ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white) ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black) |
 
-[01]  BUILDING     → AI-powered product features
-[02]  ENGINEERING  → Scalable backend & microservices
-[03]  LEARNING     → System design & deeper architecture
-[04]  EXPLORING    → 3D / WebGL / immersive interfaces
-[05]  SOLVING      → DSA & difficult engineering problems
-[06]  SHIPPING     → Real products, not just tutorials
+<!-- EDIT: delete any badge you couldn't confidently discuss in an interview. A shorter, honest stack beats a long one. -->
+
+<details>
+<summary>🧭 Skill map</summary>
+
+```mermaid
+mindmap
+  root((Samarth))
+    Backend
+      Node.js
+      Express
+      NestJS
+      Spring Boot
+    Security
+      JWT
+      AES-256-GCM
+      RSA
+      Role based access
+    Data
+      MongoDB
+      MySQL
+      PostgreSQL
+    Cloud and DevOps
+      Docker
+      Terraform
+      Ansible
+      Jenkins
 ```
 
----
+</details>
 
-# `07 / TERMINAL`
+<img src="assets/divider.svg" alt="" width="100%"/>
 
-```bash
-$ whoami
+## 🚀 Featured projects
 
-samarth@developer:~$ full-stack-engineer
-samarth@developer:~$ backend-engineer
-samarth@developer:~$ product-builder
+### 🔐 SecureChat: end-to-end encrypted real-time chat
+A privacy-focused backend where the server relays encrypted payloads and never reads message content.
 
-$ cat philosophy.txt
+- Hybrid encryption: **AES-256-GCM** for messages, **RSA-wrapped keys** for key exchange
+- Real-time delivery over **Socket.IO**, with **JWT** authentication
 
-Build something useful.
-Make the architecture clean.
-Solve the difficult part.
-Learn from what breaks.
-Ship it.
-Repeat.
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=flat-square&logo=socketdotio&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![AES](https://img.shields.io/badge/AES--256--GCM-0B0D17?style=flat-square) ![RSA](https://img.shields.io/badge/RSA-0B0D17?style=flat-square)
 
-$ echo $STATUS
+**[View repository →](https://github.com/Samarth622/securechat-backend)**
 
-ONLINE ██████████████████████████
+<details>
+<summary>🏗️ Architecture</summary>
+
+```mermaid
+flowchart LR
+    A["Client"] -->|"encrypts with AES-256-GCM"| B["RSA-wrapped session key"]
+    B --> C["Socket.IO"]
+    C --> D["Node.js / Express"]
+    D --> E[("MongoDB")]
+    D -.->|"relays ciphertext only"| F["Recipient client"]
 ```
 
----
-
-# `08 / CONNECT.WITH.ME`
-
-<div align="center">
-
-### `Have an interesting problem?`
-
-### `Let's build something worth remembering.`
+</details>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/samarthgupta622/">
-<img src="https://img.shields.io/badge/LINKEDIN-0B0D17?style=for-the-badge&logo=linkedin&logoColor=00E5FF"/>
-</a>
+### 🏦 Banking Core: microservices banking system
+A multi-service backend split by responsibility instead of one monolith.
 
-<a href="mailto:guptasamarth622@gmail.com">
-<img src="https://img.shields.io/badge/EMAIL-0B0D17?style=for-the-badge&logo=gmail&logoColor=7CFF6B"/>
-</a>
+- API Gateway in front of **Account**, **Payment** and **Transaction** services
+- Dedicated **Fraud Detection** and **Notification** services
+- Containerised with Docker
 
-<a href="https://github.com/Samarth622">
-<img src="https://img.shields.io/badge/GITHUB-0B0D17?style=for-the-badge&logo=github&logoColor=FFFFFF"/>
-</a>
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white) ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-<br/><br/>
+**[View repository →](https://github.com/Samarth622/Banking-Application)**
 
-`⚡ ALWAYS BUILDING • ALWAYS LEARNING • ALWAYS SHIPPING ⚡`
+<details>
+<summary>🏗️ Architecture</summary>
+
+```mermaid
+flowchart TD
+    G["API Gateway"] --> A["Account service"]
+    G --> P["Payment service"]
+    G --> T["Transaction service"]
+    P --> F["Fraud detection"]
+    T --> F
+    P --> N["Notification"]
+    T --> N
+```
+
+</details>
 
 <br/>
 
-<img src="https://komarev.com/ghpvc/?username=Samarth622&style=for-the-badge&color=7C3AED&label=PROFILE+SCANS"/>
+### 🤖 RFP AI System: AI-assisted procurement
+A full-stack platform for RFP generation, vendor management, proposal parsing and AI-assisted proposal comparison.
 
-</div>
+- Gemini drafts RFPs and compares vendor proposals
+- Takes a request from RFP to a final decision in one flow
 
----
+![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white) ![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square) ![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 
-<div align="center">
+**[View repository →](https://github.com/Samarth622/RPF-AI-SYSTEM)**
+<!-- EDIT: the repo name has a typo (RPF instead of RFP). After you rename it to rfp-ai-system, update this link. -->
 
-**`SAMMARTH GUPTA // SYSTEM ONLINE`**
+<details>
+<summary>🏗️ Flow</summary>
 
-*Made with curiosity, engineering and a slightly unreasonable love for building things.*
+```mermaid
+flowchart LR
+    R["RFP"] --> AI["Gemini AI"] --> V["Vendors"] --> P["Proposals"] --> C["AI comparison"] --> D["Decision"]
+```
 
-</div>
+</details>
+
+<br/>
+
+### 🥗 FoodLens: food intelligence platform
+A product I founded around barcode-based food lookup, nutrition analysis, personalisation and consumption history.
+
+- Scans a barcode, pulls data from OpenFoodFacts, normalises it and turns it into personalised insight
+- Full-stack: React frontend with a Node.js and Express API
+
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white) ![JWT](https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white)
+
+**[Backend repo →](https://github.com/Samarth622/Foodlens-Backend)** · **[Frontend repo →](https://github.com/Samarth622/Foodlens-frontend)**
+
+<details>
+<summary>🏗️ Flow</summary>
+
+```mermaid
+flowchart LR
+    B["Barcode scan"] --> O["OpenFoodFacts API"] --> N["Normalise data"] --> A["Nutrition analysis"] --> I["Personalised insight"]
+```
+
+</details>
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+## 🧪 More builds
+
+| Project | What it explores | Link |
+|---|---|---|
+| 💸 **PayCircle** | Java backend + TypeScript frontend on PostgreSQL, dockerised | [Repo](https://github.com/Samarth622/paycircle) |
+| 🎯 **Trello Clone** | Boards, lists, cards, permissions and JWT auth | [Backend](https://github.com/Samarth622/Trello-Clone-Backend) · [Frontend](https://github.com/Samarth622/Trello-Clone-Frontend) |
+| 🔑 **Auth systems** | Stateless JWT auth, registration, role-based access in Spring Boot and NestJS | [Spring Boot](https://github.com/Samarth622/SpringBoot-JWT-Auth) · [NestJS](https://github.com/Samarth622/NestJs-Auth-) |
+| 💳 **Billing System** | React + Spring Boot full-stack architecture | [Repo](https://github.com/Samarth622/Billing-System) |
+| 🐞 **BugBuster Backend** | API design for a bug-tracking style backend in Java | [Repo](https://github.com/Samarth622/BugBuster-Backend) |
+| 🛒 **E-Comm** | Auth, products, cart and orders in a full-stack store | [Repo](https://github.com/Samarth622/E-Comm) |
+| 🧠 **Interpreter in Go** | A programming-language interpreter written in Go | [Repo](https://github.com/Samarth622/interpreter) |
+| ☁️ **Cloud & DevOps toolkit** | Infrastructure as code and CI/CD: Terraform, Ansible, Jenkins | [Terraform](https://github.com/Samarth622/Terraform-module) · [Ansible](https://github.com/Samarth622/ansible-playbook) · [Jenkins](https://github.com/Samarth622/Jenkins-pipeline) |
+| 🎨 **JSON Visualizer** | Developer tooling and data visualisation | [Repo](https://github.com/Samarth622/Json-Visualizer) |
+
+<!-- EDIT: PayCircle, Interpreter and E-Comm have no description on GitHub, so add a one-line summary to each repo and refine the text above. -->
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+## 🏆 Highlights
+
+| | |
+|---|---|
+| 🥇 **1st rank**, Intercollege Coding Hackathon | 🚀 **Founder**, FoodLens |
+| 🧩 **1000+** coding problems solved | 💼 **4+** freelance projects, 5-star client feedback |
+| 🧱 Microservices and scalable backend systems | ⭐ GitHub **Pull Shark** |
+
+<!-- EDIT: add the hackathon name and year, link your LeetCode/Codeforces profile, and link a client testimonial. Verifiable claims convert much better. -->
+
+## 🎯 Currently
+
+> [!NOTE]
+> 🏦 **Now building:** [`northstar-banking-platform`](https://github.com/Samarth622/northstar-banking-platform), a Java banking platform.
+<!-- EDIT: add one line on what it does (services, features, stack). -->
+
+- ☕ Going deeper on Java and Spring Boot
+- 🏗️ System design and architecture
+- 🧠 Practising DSA and hard engineering problems
+
+<img src="assets/divider.svg" alt="" width="100%"/>
+
+## 📫 Let's connect
+
+Got a backend problem, a product idea, or an open-source project that needs a hand?
+The fastest way to reach me is **[LinkedIn](https://www.linkedin.com/in/samarthgupta622/)**, or send an **[email](mailto:guptasamarth622@gmail.com)**.
+
+Issues and pull requests on my repositories are welcome.
+
+<p align="center">
+  <sub>Made with curiosity, clean architecture, and a slightly unreasonable love for shipping.</sub>
+</p>

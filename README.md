@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Samarth Gupta, Backend Engineer. Node.js, Java and Spring Boot. APIs, microservices and security." width="100%"/>
+  <img src="./banner.svg" alt="Samarth Gupta, Backend Engineer. Node.js, Java and Spring Boot. APIs, microservices and security." width="100%"/>
 </div>
 
 <p align="center">
@@ -13,10 +13,10 @@
 </p>
 
 <p align="center">
-  <img src="assets/terminal.svg" alt="Terminal: samarth, backend engineer. 8 to 9 months professional, 3 plus years building projects. Now building northstar-banking-platform." width="760"/>
+  <img src="./terminal.svg" alt="Terminal: samarth, backend engineer. 8 to 9 months professional, 3 plus years building projects. Now building northstar-banking-platform." width="760"/>
 </p>
 
-<img src="assets/divider.svg" alt="" width="100%"/>
+<img src="./divider.svg" alt="" width="100%"/>
 
 ## 👋 At a glance
 
